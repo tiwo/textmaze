@@ -107,10 +107,10 @@ def gen_maze(m, n, walls=True):
         I = i + _[0]
         J = j + _[1]
         Direction = _[2]
-        assert 0 <= i <= m
-        assert 0 <= j <= n
-        assert 0 <= I <= m
-        assert 0 <= J <= n
+        assert 0 <= i < m
+        assert 0 <= j < n
+        assert 0 <= I < m
+        assert 0 <= J < n
         if not equiv.equiv((i, j), (I, J)):
             maze[i][j] += direction
             maze[I][J] += Direction
